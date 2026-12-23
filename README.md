@@ -1,6 +1,6 @@
 # Faseeh Padinjarathil
 
-Computer Science undergraduate at the University of Wollongong in Dubai (UOWD) focused on **defensive cybersecurity**, **threat intelligence**, **cloud/Kubernetes security**, and **Python backend engineering**.
+Computer Science undergraduate at the University of Wollongong in Dubai (UOWD) focused on **defensive cybersecurity**, **threat intelligence**, **AI/ML engineering**, **cloud/Kubernetes security**, and **Python backend engineering**.
 
 📍 Abu Dhabi, UAE · 📫 [faseehp@outlook.com](mailto:faseehp@outlook.com) · [![ISC2 CC](https://img.shields.io/badge/ISC2-CC-005A9C?style=flat-square)](https://www.isc2.org/certifications/cc) [![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=flat-square)](https://learn.microsoft.com/en-us/credentials/) [![SC-900](https://img.shields.io/badge/Microsoft-SC--900-5C2D91?style=flat-square)](https://learn.microsoft.com/en-us/credentials/) [![CS50x](https://img.shields.io/badge/Harvard-CS50x-A51C30?style=flat-square)](https://cs50.harvard.edu/x/)
 
@@ -15,10 +15,13 @@ A self-hosted phishing-kit intelligence pipeline for defensive security research
 
 ---
 
-### Open-Source Security Contributions
+### Open-Source Contributions
 
 | Project | Domain | Contribution | Status |
 | :--- | :--- | :--- | :--- |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy/pull/11184) | AI / LLM Frameworks | Replaced manual `Literal` annotation quoting in `dspy/adapters/utils.py` with `repr(s)` to fix invalid syntax on backslashes, newlines, and mixed quotes, with round-trip regression tests | Open PR |
+| [huggingface/datasets](https://github.com/huggingface/datasets/pull/9390) | AI / ML Data Infrastructure | Fixed leading space in Elasticsearch default `"stopwords"` analyzer key (`src/datasets/search.py` and matching docstrings) with an analyzer-config assertion in `tests/test_search.py` | Open PR |
+| [evidentlyai/evidently](https://github.com/evidentlyai/evidently/pull/2032) | AI / ML Evaluation & Monitoring | Handled `pd.NA`, `pd.NaT`, and `np.floating` NaN in `TextLength` and `TextMatch` descriptors to prevent `TypeError` crashes and false `"<NA>"` matches, with regression tests | Open PR |
 | [MISP/PyMISP](https://github.com/MISP/PyMISP/pull/1536) | Threat Intelligence | Offline endpoint contract tests (36 cases), stdlib AST/PHP controller/OpenAPI API drift checker, and weekly drift workflow covering MISP `2.5` & `3.0` (addresses [#1522](https://github.com/MISP/PyMISP/issues/1522)) | Open PR |
 | [cisagov/trustymail](https://github.com/cisagov/trustymail/pull/177) | Email Security (DMARC) | Fixed subdomain DMARC reporting URI inheritance (`rua`/`ruf`) per RFC 7489 / RFC 9989 with DNS-fixture regression tests (fixes [#168](https://github.com/cisagov/trustymail/issues/168)) | Open PR |
 | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma/pull/6836) | Detection Engineering | Scoped Linux React2Shell command-line detection to `sh -c` children and tightened `' -c '` flag matching to eliminate unrelated Node.js false positives (fixes [#6731](https://github.com/SigmaHQ/sigma/issues/6731)) | Open PR |
